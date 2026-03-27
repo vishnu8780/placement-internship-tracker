@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Light theme — Placement Tracker */
+    --background: 0.968 0.005 245;
+    --foreground: 0.17 0.01 265;
+    --card: 1 0 0;
+    --card-foreground: 0.17 0.01 265;
+    --popover: 1 0 0;
+    --popover-foreground: 0.17 0.01 265;
+    --primary: 0.52 0.22 264;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.93 0.01 245;
+    --secondary-foreground: 0.17 0.01 265;
+    --muted: 0.94 0.008 245;
+    --muted-foreground: 0.53 0.01 265;
+    --accent: 0.93 0.01 245;
+    --accent-foreground: 0.17 0.01 265;
+    --destructive: 0.59 0.22 27;
+    --destructive-foreground: 1 0 0;
+    --border: 0.92 0.01 245;
+    --input: 0.92 0.01 245;
+    --ring: 0.52 0.22 264;
+
+    /* Chart / status colors */
+    --chart-applied: 0.58 0.22 264;
+    --chart-screening: 0.66 0.17 170;
+    --chart-interview: 0.68 0.2 150;
+    --chart-offer: 0.72 0.18 75;
+    --chart-rejected: 0.59 0.22 27;
+    --chart-withdrawn: 0.56 0.23 295;
+    --chart-1: 0.58 0.22 264;
+    --chart-2: 0.66 0.17 170;
+    --chart-3: 0.68 0.2 150;
+    --chart-4: 0.72 0.18 75;
+    --chart-5: 0.59 0.22 27;
+
+    /* Sidebar — dark gradient */
+    --sidebar: 0.13 0.08 270;
+    --sidebar-foreground: 0.9 0.02 265;
+    --sidebar-primary: 0.58 0.22 264;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.22 0.08 268;
+    --sidebar-accent-foreground: 0.95 0.02 265;
+    --sidebar-border: 0.22 0.06 268;
+    --sidebar-ring: 0.52 0.22 264;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+/* Status color utility classes */
+.status-applied {
+  background-color: oklch(0.93 0.05 264);
+  color: oklch(0.38 0.18 264);
+}
+.status-screening {
+  background-color: oklch(0.93 0.05 170);
+  color: oklch(0.38 0.15 170);
+}
+.status-interview {
+  background-color: oklch(0.93 0.05 150);
+  color: oklch(0.38 0.16 150);
+}
+.status-offer {
+  background-color: oklch(0.95 0.06 75);
+  color: oklch(0.45 0.16 75);
+}
+.status-rejected {
+  background-color: oklch(0.93 0.05 27);
+  color: oklch(0.38 0.18 27);
+}
+.status-withdrawn {
+  background-color: oklch(0.93 0.05 295);
+  color: oklch(0.38 0.18 295);
+}
+
+.sidebar-gradient {
+  background: linear-gradient(
+    180deg,
+    oklch(0.13 0.08 270) 0%,
+    oklch(0.25 0.12 265) 100%
+  );
+}
